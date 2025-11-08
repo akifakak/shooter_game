@@ -4,8 +4,10 @@
         {
             "label": "Build LÖVE",
             "type": "process",
-            "command": "makelove",
+            "command": "python",
             "args": [
+                "-m",
+                "makelove",
                 "--config",
                 "make_all.toml"
             ],
@@ -13,6 +15,6 @@
                 "kind": "build",
                 "isDefault": true
             }
-        },
+        }
     ]
 }
